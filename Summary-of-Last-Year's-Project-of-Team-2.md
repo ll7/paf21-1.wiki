@@ -7,6 +7,8 @@ Das Team 2 hat in Ihrer Struktur grundlegend in drei Kategorien aufgeteilt:
 2. Planning
 3. Acting
 
+![](https://github.com/ll7/psaf2/blob/main/documentation/package_overview.svg)
+
 ## 1. Perception
 Für die Wahrnehmung der Umgebung werden verschiedene Sensoren eingesetzt.
 * RGB-Kamera (x=2.0, y=0.0, z=2.0)
@@ -23,7 +25,8 @@ Für die Wahrnehmung der Umgebung werden verschiedene Sensoren eingesetzt.
 * Kollisionssensor (x=0.0, y=0.0, z=0.0)
 * Lane Invasion Detector (x=0.0, y=0.0, z=0.0)
 
-Die vollständige Sensorkonfiguration kann [hier](https://github.com/ll7/psaf2/blob/main/Acting/ego_vehicle/config/sensors.json) gefunden werden. 
+Die vollständige Sensorkonfiguration kann [hier](https://github.com/ll7/psaf2/blob/main/Acting/ego_vehicle/config/sensors.json) gefunden werden.
+
 Weitere mögliche Sensoren können unter folgenden [Link](https://carla.readthedocs.io/en/latest/ref_sensors/) gefunden werden.
 
 
@@ -45,7 +48,10 @@ Aus dem Aufbau ist zu erkennen, dass die Regelung für das Gaspedal und Bremsped
 Als Literatur dient vor allem das Paper [Automatic Steering Methods for Autonomous Automobile Path Tracking](https://www.ri.cmu.edu/pub_files/2009/2/Automatic_Steering_Methods_for_Autonomous_Automobile_Path_Tracking.pdf).
 
 
-
+# Conclusion
+* Core Nodes (Planner, Radar, Vehicle Control) work well together. They are simple and very effective.
+* Behavior Tree is a good choice as it helps debugging and understanding the system and gives structure.
+* Line-Detection works okay, but horizontal lines appear very late on the semantic segmentation camera. That makes stopping at a line hard.
 
 
 
