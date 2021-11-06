@@ -53,6 +53,16 @@ Als Literatur dient vor allem das Paper [Automatic Steering Methods for Autonomo
 * Behavior Tree is a good choice as it helps debugging and understanding the system and gives structure.
 * Line-Detection works okay, but horizontal lines appear very late on the semantic segmentation camera. That makes stopping at a line hard.
 
+# Literatur
+An weitere Literatur wird nichts angegeben.
 
+# Unser Fazit
+* Kein einheitliches Readme-/Wiki- Konzept.
+* Schönere Aufbereitung der Ergebnisse.
+* Getting started für ein System ohne vorherige Konfiguration (Schrittweise Erklärung) --> wissen nicht wie das Projekt richtig gestartet wird..
+* Beispielkoordinaten angeben 
+* Einfache Bilderkennung mit der Segmentierungskamera und der RGB-Kamera möglich
+
+-> Dieses Projekt sollte nicht unbedingt weiterverfolgt werden.
 
 
