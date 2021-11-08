@@ -1,6 +1,6 @@
 # 
 
-# Aufbau
+# Structure
 
 The structure of team 2 is basically divided into three categories:
 1. Perception 
