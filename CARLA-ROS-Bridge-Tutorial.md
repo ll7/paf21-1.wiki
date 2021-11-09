@@ -43,6 +43,15 @@ roslaunch carla_ego_vehicle carla_ego_vehicle.launch \
 # assuming the sensors are located in config/sensors.json
 ```
 
+## Observe the Ego Vehicle Status
+For simply accessing the vehicle status, subscribe to the related ROS topic.
+
+Use following command to subscribe to the ego vehicle status.
+
+```sh
+rostopic echo /carla/ego_vehicle/vehicle_status
+```
+
 ## Create a Spectator Camera
 Now that we have spawned a vehicle, we need to direct the spectator camera
 to see it driving.
