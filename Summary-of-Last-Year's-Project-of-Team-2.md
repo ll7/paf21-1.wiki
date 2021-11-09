@@ -25,7 +25,7 @@ Various sensors are used to receive the surroundings.
 * Collision sensor(x=0.0, y=0.0, z=0.0)
 * Lane Invasion Detector (x=0.0, y=0.0, z=0.0)
 
-The complete sensor configuration can be found  [here](https://github.com/ll7/psaf2/blob/main/Acting/ego_vehicle/config/sensors.json).
+The complete sensor configuration can be found [here](https://github.com/ll7/psaf2/blob/main/Acting/ego_vehicle/config/sensors.json).
 
 Other possible sensors can be found under the following [Link](https://carla.readthedocs.io/en/latest/ref_sensors/).
 
@@ -36,16 +36,16 @@ The camera with semantic segmentation was used to recognize traffic lights and s
 ## 2. Planning 
 Planning is divided into the local planner and the global planner. In the global planner, the map is divided into many street sections (lanelets). A road section always consists of only one lane. The route is calculated in the global planner using the Dijkstra algorithm. The local planner calculates the route within a street section using the current sensor information (e.g. lane change, avoiding an obstacle, staying in lane).
 
-In addition, the planning contains the behavior tree. With this it is possible to decide between the different actions based on the current situation. The advantages of a behavior tree are the modular structure, the hierarchical structure, the graphic representation, the simplicity and the explicit handling of sequences, fallbacks and interruptions. The detailed structure of the behavior tree can be found [here](https://github.com/ll7/psaf2/tree/main/Planning/behavior_agent) gefunden werden. 
+In addition, the planning contains the behavior tree. With this it is possible to decide between the different actions based on the current situation. The advantages of a behavior tree are the modular structure, the hierarchical structure, the graphic representation, the simplicity and the explicit handling of sequences, fallbacks and interruptions. The detailed structure of the behavior tree can be found [here](https://github.com/ll7/psaf2/tree/main/Planning/behavior_agent). 
 
 
 ## 3. Acting
 The structure for controlling the vehicle is shown in the following picture.
 ![](https://github.com/ll7/psaf2/blob/main/documentation/wiki/path-tracking/information-flow-pathtracking.svg)
 
-The structure shows that the control for the accelerator and brake pedal is implemented using a PID controller. The steering angle is calculated using the [Stanley method] (https://github.com/ll7/psaf2/wiki/Path-Tracking-Algorithmen#stanley-modus). In this method, the vehicle is limited to the dynamics of a bicycle for the sake of simplicity. In this method, the further the vehicle is from the actual route, the greater the steering angle. A point on the route in front of the vehicle is selected that will being tried to approach. The distance of the point is chosen depending on the speed. 
+The structure shows that the control for the accelerator and brake pedal is implemented using a PID controller. The steering angle is calculated using the [Stanley method](https://github.com/ll7/psaf2/wiki/Path-Tracking-Algorithmen#stanley-modus). In this method, the vehicle is limited to the dynamics of a bicycle for the sake of simplicity. In this method, the further the vehicle is from the actual route, the greater the steering angle. A point on the route in front of the vehicle is selected that will being tried to approach. The distance of the point is chosen depending on the speed. 
 
-These paper serves primarily as literature[Automatic Steering Methods for Autonomous Automobile Path Tracking](https://www.ri.cmu.edu/pub_files/2009/2/Automatic_Steering_Methods_for_Autonomous_Automobile_Path_Tracking.pdf).
+This paper serves primarily as literature: [Automatic Steering Methods for Autonomous Automobile Path Tracking](https://www.ri.cmu.edu/pub_files/2009/2/Automatic_Steering_Methods_for_Autonomous_Automobile_Path_Tracking.pdf).
 
 
 # Conclusion
