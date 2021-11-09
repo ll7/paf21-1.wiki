@@ -32,6 +32,13 @@ Other possible sensors can be found under the following [Link](https://carla.rea
 
 The camera with semantic segmentation was used to recognize traffic lights and street signs in order to detect the positions of recognized objects. These positions were then used to cut out the corresponding image from the RGB camera and then they used OCR-Text recognition to get the speed litmits and signs. The traffic lights were recognized with the help of the dominant color.
 
+### OCR
+OCR stands for optical character recognition and it is used to recognize characters in pictures. It has three major steps.
+1. Pre-processing: In this step the images are preprocessed: individual pixels are deleted, missing pixels can be added or the image is converted from color to black-and-white. This step increases the chance for recognition.
+2. Text recognition: This step is the core of the OCR algorithmn and it generates a ranked list of candidates. In this implementaion the Python package "pytesseract" is used. Python-tesseract is a wrapper for Google's Tesseract-OCR engine.
+3. Post-proccesing: In this step the OCR accuracy can be increased by using a lexicon. The lexicon is a list of words that are allowed to occur in a document.
+
+The implementation can be found [here](https://github.com/ll7/psaf2/blob/main/Perception/street_object_detector/src/street_object_detector/street_object_detector.py).
 
 ## 2. Planning 
 Planning is divided into the local planner and the global planner. In the global planner, the map is divided into many street sections (lanelets). A road section always consists of only one lane. The route is calculated in the global planner using the Dijkstra algorithm. The local planner calculates the route within a street section using the current sensor information (e.g. lane change, avoiding an obstacle, staying in lane).
