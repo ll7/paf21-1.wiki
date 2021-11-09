@@ -11,15 +11,15 @@ The structure of team 2 is basically divided into three categories:
 
 ## 1. Perception
 Various sensors are used to receive the surroundings.
-* RGB-Kamera (x=2.0, y=0.0, z=2.0)
-* RGB-Kamera (x=-4.5, y=0.0, z=2.8)
+* RGB camera (x=2.0, y=0.0, z=2.0)
+* RGB camera (x=-4.5, y=0.0, z=2.8)
 * Lidar (x=0.0, y=0.0, z=0.5)
 * Lidar (x=0.0, y=0.0, z=2.4)
 * Radar (x=2.0, y=0.0, z=0.5)
 * Semantic segmentation camera (x=2.0, y=0.0, z=2.0)
 * Semantic segmentation camera (x=2.0, y=0.0, z=2.0) (andere Auflösung)
 * Depth camera (x=2.0, y=0.0, z=2.0)
-* Direct Vision Standard (DVS) Kamera (x=2.0, y=0.0, z=2.0) 
+* Direct Vision Standard (DVS) camera (x=2.0, y=0.0, z=2.0) 
 * Global Navigation Satellite System (GNSS) (x=1.0, y=0.0, z=2.0)
 * Inertial Measurement Unit (IMU) (x=2.0, y=0.0, z=2.0)
 * Collision sensor(x=0.0, y=0.0, z=0.0)
