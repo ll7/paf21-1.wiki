@@ -53,6 +53,8 @@ Use following command to create a spectator camera.
 roslaunch carla_spectator_camera carla_spectator_camera.launch
 ```
 
+TODO: this doesn't seem to work yet, figure out how this is done
+
 ## Register an Ackermann Remote Control
 As it is, we have spawned a vehicle and are able to see it. Now we need to
 attach a remote control to the vehicle for driving it. There are multiple
