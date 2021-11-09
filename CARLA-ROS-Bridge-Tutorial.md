@@ -7,7 +7,7 @@ world information that way.
 Use following command to start the CARLA simulator on your local machine.
 
 ```sh
-cd ~/carla-0.9.10.1
+cd ~/carla_0.9.10.1
 ./CarlaUE4.sh
 ```
 
