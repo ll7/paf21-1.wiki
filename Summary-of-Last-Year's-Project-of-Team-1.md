@@ -150,8 +150,66 @@ State Machine
 
 ### 2.3 Sensor/ Perception
 #### 2.3.1 Task
+Generating information using sensor data. In this case mainly cameras.
+
 #### 2.3.2 Communication
+This module publishes its information to the local planner and receives information from the CARLA-ROS Bridge and a Preprocessing of Camera data
+
+Sensor Preprocessing:
+- Subscribed to:
+    - [Combined Camera Image](https://carla.readthedocs.io/en/stable/cameras_and_sensors/#camera-semantic-segmentation)
+    - Semantic Segmented Camera (Highlights semantic different objects, E.G Cars, Trees, Pedestrants)
+    - RGB Image
+    - Depth Image
+
+Local Planning:
+- Publishes:
+    - Traffic Sign Information
+        - Arrays containing all speed signs, stop marks, stop signs and traffic lights
+    - Stop Line Information
+        - Array containing all stop lines? (Code Comment says stop signs, but topic name suggests otherwise)
+
 #### 2.3.3 Modules
+Detection Service
+- Parses Sensor Data into message via ROS
+- All Detectors + CARLA  Simulator need 7.8 GB Graphicsmemory
+
+Stop Line Detector
+- Detects Stop Lines 
+- Uses Semantic Segmentation Camera to extract street markings
+- Filtered Image uses edge detection [Canny](https://en.wikipedia.org/wiki/Canny_edge_detector)
+- A Hough Line detector will use these edges to identify lines ([OpenCV](https://learnopencv.com/hough-transform-with-opencv-c-python/))
+- Calculate distance to line
+
+Stop Mark Detector
+- Used algorithm of previous year project WS19 
+- [YoloV3](https://viso.ai/deep-learning/yolov3-overview/)
+- Last Trained Model available [here](https://git.rz.uni-augsburg.de/luttkule/carla-praktikum-ws2019/-/blob/master/carla_object_recognition/yolo-obj_last.weights)
+- Uses RGB Camera data
+
+Traffic Light Detector
+- detects traffic lights and their current state
+- only looks at objects inside a perimeter of 100m (calculation heavy)
+- calulate distance to traffic light with the depth camera image
+- some traffic lights dont have a stop line
+- Semantic Segment Camera to draw bounding box around camera
+- Create Mask to select pixels from depth image
+- Calculate Distance from depth image
+- Extract traffic light status with [Resnet18](https://pytorch.org/hub/pytorch_vision_resnet/)
+- Trained model [available](https://github.com/ll7/psaf1/blob/master/psaf_ros/psaf_perception/models/traffic_sign-classifier-2021-01-19-09:53:51.pt)
+- Classification (Red, Green, Yellow, Backside)
+- Precision > 92%
+  
+Traffic Sign Detector
+- Detecting traffic signs and calculating distance
+- analog to traffic light detector (Theyy even copied the text from traffic light detector and forgot to replace traffic light with traffic signs)
+- Classification (Backside, speed_30, speed_60, speed_90, stop, speed_limit_30, speed_limit_40, speed_limit_60)
+- speed_x describes european speed limit signs
+- speed_limit_x describes american speed limit signs
+- Precision > 92%
+
+        Note: Resnet18(CNN 18 Layers) best trade off computation time vs precision 
+    
 ### 2.4 Steering
 #### 2.4.1 Task
 #### 2.4.2 Communication
