@@ -1,5 +1,3 @@
-
-# Tesla's Self-Driving Approach
 Tesla has spent huge amounts of resources into developing a self-driving car.
 They do sophisticated AI research, develop their own AI training chip and
 run their own GAN-empowered simulator to train in a synthetic world.
@@ -7,17 +5,16 @@ Following information is taken from a presentation held on 20th August 2021.
 
 ## Sensors
 - 8 cameras surrounding the car
+- each camera provides a 1280x960 resolution (12-bit pixels) at 36 fps
 - nothing else
-
-## Cameras
-- provides 1280x960 resolution (12-bit pixels) at 36 fps
 
 ## Model: HydraNet
 - image preprocessing into feature vectors
-- task-related processing on those features to fulfil self-driving tasks
+- task-related processing on those features to fulfill self-driving tasks
 - HydraNet:
-  - task-related processes share the same feature vectors as input
-  - task like e.g. object detection, traffic light interaction, lane prediction, ...
+  - task-related processes share the same preprocessed feature vectors as input
+  - preprocessing = body of the hydra
+  - task-related processing = heads of the hydra
 
 ## Image Preprocessing
 - image rectification as signal normalization
