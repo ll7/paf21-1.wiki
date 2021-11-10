@@ -1,4 +1,4 @@
-This Wiki page is loosely intertwined with [CARLA ROS Bridge Tutorial](https://github.com/ll7/paf21-1/wiki/CARLA-ROS-Bridge-Tutorial) and also give an overview on how to work with CARLA,= and gives first steps on running it and experiencing it the first hand.
+This Wiki page is loosely intertwined with [CARLA ROS Bridge Tutorial](https://github.com/ll7/paf21-1/wiki/CARLA-ROS-Bridge-Tutorial) but gives an overview on how to work with CARLA, plus first steps on running it and experiencing it the first hand.
 
 ## Link To Oficial Carla-Ros-Bridge Repo
 
@@ -9,7 +9,7 @@ This Wiki page is loosely intertwined with [CARLA ROS Bridge Tutorial](https://g
 
 [0.9.10 Version](https://carla.readthedocs.io/en/0.9.10/)
 
-## Step 1 : Start Carla
+## Start Carla
 In the terminal go inside carla_0.9.10.1 folder and run the following command to execute the package file and start the simulation: 
 
 ```
@@ -77,7 +77,7 @@ Use ARROWS or WASD keys for control.
     H/?          : toggle help
     ESC          : quit
 
-## Step 2 : Ros-Bridge
+## Start Ros-Bridge
 
 The are following features, that Rot-Bridge for CARLA provides:
 
@@ -99,3 +99,13 @@ rostopic list
 Topics are named buses over which nodes exchange messages. Topics have anonymous publish/subscribe semantics, which decouples the production of information from its consumption. In general, nodes are not aware of who they are communicating with. Instead, nodes that are interested in data subscribe to the relevant topic; nodes that generate data publish to the relevant topic. There can be multiple publishers and subscribers to a topic. Topics are intended for unidirectional, streaming communication. 
 
 In other words, topics allow us to push data to or read data from.
+
+One of the topics listed from above command would be of _carla_msgs.CarlaEgoVehicleControl_, which means we can make the car moving.
+
+```
+ rostopic pub /carla/ego_vehicle/vehicle_control_cmd carla_msgs/CarlaEgoVehicleControl "{throttle: 1.0, steer: 0.0}" -r 10
+```
+What this actually says: Rostopic publish (pub stands for publish) to this topic _vehicle_control_cmd_ (cmd stands for command) and then we specify the massage format.
+Command above makes the car drive forward with no steering whatsoever.
+
+_Hint_ : If the car doesn't start driving check if you set manually control to auto by pressing **B** again.
