@@ -17,7 +17,7 @@ In the terminal go inside carla_0.9.10.1 folder and run the following command to
 CarlaUE4.exe  # on Windows
 ```
 
-_CARLA Start Page image_
+![Carla Start Page](https://github.com/ll7/paf21-1/blob/master/imgs/Carla-Start-Page.png)
 
 Internet is full of creative ideas on how to also start CARLA simulator using additional prefixes, that supposedly could give extra functionality, like implicitly specifying number of fps or op OpenGl. 
 
@@ -38,7 +38,8 @@ cd PythonAPI/examples
 python3 manual_control.py
 ```
 
-_Carla Manual Control image_
+![Carla Manual Control](https://github.com/ll7/paf21-1/blob/master/imgs/Carla-Manual-Control.png)
+
 
 The are following. controls available:
 
@@ -91,7 +92,10 @@ _Hint_ : if you cannot drive, press **B** to allow manually control or address t
 ```
 roslaunch carla_ros_bridge carla_ros_bridge_with_example_ego_vehicle.launch
 ```
-lis all the topics, the above node opens for you:
+
+![ROS Bridge Manuall Control](https://github.com/ll7/paf21-1/blob/master/imgs/Ros-Bridge-with-Manuall-Controll.png)
+
+List all the topics, the above node opens for you:
 ```
 rostopic list
 ```
