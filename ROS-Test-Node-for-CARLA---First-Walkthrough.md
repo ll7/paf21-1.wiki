@@ -30,7 +30,7 @@ if one desires, he could open window with predefined resolution. Hopefully, it i
 ./CarlaUE4.sh -windowed -ResX-320 -ResY-240
 ```
 
-##### Also, CARLA package provides different ready-to-go examples, that allow control over the CARLA world through it's Python API. For instance, span a car to drive it manually
+Also, CARLA package provides different ready-to-go examples, that allow control over the CARLA world through it's Python API. For instance, span a car to drive it manually
 
 ```
 # in the carla_0.9.10.1 folder
@@ -109,3 +109,46 @@ What this actually says: Rostopic publish (pub stands for publish) to this topic
 Command above makes the car drive forward with no steering whatsoever.
 
 _Hint_ : If the car doesn't start driving check if you set manually control to auto by pressing **B** again.
+
+## Listening to Topics
+There is a 50/50 well written [tutorial](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29) on how to write subscribers and listeners
+
+So, what you basically need to know is the topics your ode opens. For instance, _EgoVehicle_ node has such interesting topic as `/carla/ego_vehicle/camera/depth/front/camera_info`. Folder _tests_scripts_ has the whole example code (as well as `/carla/ego_vehicle/vehicle_status` example). 
+These are the most important milestones:
+``` 
+from sensor_msgs.msg import CameraInfo 
+```
+and
+
+```
+rospy.Subscriber("/carla/ego_vehicle/camera/depth/front/camera_info", CameraInfo, callback)
+```
+
+Simply execute the subscriber code, while node is running
+
+```
+python3 subscriber_camera.py
+```
+Output would look like this :
+<pre>[INFO] [1636572059.543557, 1789.727963]: /pavlo_listener_14335_1636572036854Received header: 
+  seq: 420
+  stamp: 
+    secs: 1789
+    nsecs: 677963044
+  frame_id: &quot;ego_vehicle/camera/depth/front&quot;
+height: 70
+width: 400
+distortion_model: &quot;plumb_bob&quot;
+D: [0.0, 0.0, 0.0, 0.0, 0.0]
+K: [200.00000000000003, 0.0, 200.0, 0.0, 200.00000000000003, 35.0, 0.0, 0.0, 1.0]
+R: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+P: [200.00000000000003, 0.0, 200.0, 0.0, 0.0, 200.00000000000003, 35.0, 0.0, 0.0, 0.0, 1.0, 0.0]
+binning_x: 0
+binning_y: 0
+roi: 
+  x_offset: 0
+  y_offset: 0
+  height: 0
+  width: 0
+  do_rectify: False
+</pre>
