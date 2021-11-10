@@ -78,6 +78,13 @@ Use ARROWS or WASD keys for control.
     H/?          : toggle help
     ESC          : quit
 
+
+Or you can spawn, for instance, other 20 vehicles in Carla (The will also appear in ROS-Bridge simulator)
+
+```
+cd /carla_0.9.10.1/PythonAPI/examples
+python3 spawn_npc.py -n 20
+```
 ## Start Ros-Bridge
 
 The are following features, that Rot-Bridge for CARLA provides:
@@ -156,3 +163,12 @@ roi:
   width: 0
   do_rectify: False
 </pre>
+
+
+## To make a long story short
+
+1. Start Carla : `./CarlaUE4.sh`
+   * Add npc's, drive a car, etc. by executing corresponding package inside _carla_0.9.10.1/PythonAPI/examples_ directory
+2. Start ROS-Bridge for Carla `roslaunch carla_ros_bridge carla_ros_bridge_with_example_ego_vehicle.launch`
+3. Check available topics `rostopic list`
+4. Run subscriber, e.g. `python3 subscriber_camera.py`
