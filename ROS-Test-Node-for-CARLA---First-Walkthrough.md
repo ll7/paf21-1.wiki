@@ -30,7 +30,7 @@ if one desires, he could open window with predefined resolution. Hopefully, it i
 ./CarlaUE4.sh -windowed -ResX-320 -ResY-240
 ```
 
-### Also, CARLA package provides different ready-to-go examples, that allow control over the CARLA world through it's Python API. For instance, span a car to drive it manually
+##### Also, CARLA package provides different ready-to-go examples, that allow control over the CARLA world through it's Python API. For instance, span a car to drive it manually
 
 ```
 # in the carla_0.9.10.1 folder
@@ -78,6 +78,24 @@ Use ARROWS or WASD keys for control.
     ESC          : quit
 
 ## Step 2 : Ros-Bridge
+
+The are following features, that Rot-Bridge for CARLA provides:
+
+* Provide Sensor Data (Lidar, Semantic lidar, Cameras (depth, segmentation, rgb, dvs), GNSS, Radar, IMU)
+* Provide Object Data (Transforms (via tf), Traffic light status, Visualization markers, Collision, Lane invasion)
+* Control AD Agents (Steer/Throttle/Brake)
+* Control CARLA (Support synchronous mode, Play/pause simulation, Set simulation parameters)
+
+Launch the first node, that spawns randomly a vehicle and lets us manually control it.
+_Hint_ : if you cannot drive, press **B** to allow manually control or address the built-in help message via **H**
 ```
-roslaunch carla_ros_bridge carla_ros_bridge.launch
+roslaunch carla_ros_bridge carla_ros_bridge_with_example_ego_vehicle.launch
 ```
+lis all the topics, the above node opens for you:
+```
+rostopic list
+```
+
+Topics are named buses over which nodes exchange messages. Topics have anonymous publish/subscribe semantics, which decouples the production of information from its consumption. In general, nodes are not aware of who they are communicating with. Instead, nodes that are interested in data subscribe to the relevant topic; nodes that generate data publish to the relevant topic. There can be multiple publishers and subscribers to a topic. Topics are intended for unidirectional, streaming communication. 
+
+In other words, topics allow us to push data to or read data from.
