@@ -209,4 +209,4 @@ Carla Twist PID Control:
 - acceleration and breaking uses the PID Controller
 - steering angle get passed directly
 - Instead of AckermannDrive-messages they used Twist-messages
-- Instead of a PID- Controller they switched to a simpler P- Controller ([Paper comparing different controler](https://www.ijedr.org/papers/IJEDR1402230.pdf))
+- Instead of a PID- Controller they switched to a simpler P- Controller ([Paper comparing different controller](https://www.ijedr.org/papers/IJEDR1402230.pdf))
