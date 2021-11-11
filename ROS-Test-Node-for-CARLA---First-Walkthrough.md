@@ -1,4 +1,4 @@
-This Wiki page is loosely intertwined with [CARLA ROS Bridge Tutorial](https://github.com/ll7/paf21-1/wiki/CARLA-ROS-Bridge-Tutorial) but gives an overview on how to work with CARLA, plus first steps on running it and experiencing it the first hand.
+This Wiki page is loosely intertwined with [CARLA ROS Bridge Tutorial](https://github.com/ll7/paf21-1/wiki/CARLA-ROS-Bridge-Tutorial) but gives a first overview on how to work with CARLA, first steps on running it and experiencing it the first hand.
 
 ## Link To Oficial Carla-Ros-Bridge Repo
 
