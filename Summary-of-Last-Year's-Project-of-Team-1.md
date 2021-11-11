@@ -209,4 +209,21 @@ Carla Twist PID Control:
 - acceleration and breaking uses the PID Controller
 - steering angle get passed directly
 - Instead of AckermannDrive-messages they used Twist-messages
-- Instead of a PID- Controller they switched to a simpler P- Controller ([Paper comparing different controller](https://www.ijedr.org/papers/IJEDR1402230.pdf))
+- Instead of a PID- Controller they switched to a simpler P- Controller ([Paper comparing different controler](https://www.ijedr.org/papers/IJEDR1402230.pdf))
+
+## 3. Etc.
+
+### 3.1 Starter
+The starter has two launch files (On with traffic rules, one without). These .launch files both access one launchfile with a difference for the parameter obeyTrafficRules. Launch Parameter can be modified in the shared accessed launch file.
+Parameters:
+- use_gpu
+- always_u_turn (If the car should do an initial u-turn, still kinda confused about this part though)
+- role_name (name of the vehicle)
+- vehicle_filter (vehicle model in our case always vehicle.tesla.model3)
+- town (the loaded map)
+
+### 3.2 Optimizer
+- Random Search Optimizer with Exploration/ Exploitation
+- Used to optimize parameter set
+- In the available Version its used to optimize the PID-Parameter
+- Can be adapted to optimize other parameter Set
