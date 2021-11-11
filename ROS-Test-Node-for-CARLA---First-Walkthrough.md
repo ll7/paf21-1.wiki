@@ -107,6 +107,7 @@ List all the topics, the above node opens for you:
 rostopic list
 ```
 
+Each node has it’s own topics, but the topics itself a can be opened by many nodes. So, run the command above to check which topics are available to you by this node. 
 Topics are named buses over which nodes exchange messages. Topics have anonymous publish/subscribe semantics, which decouples the production of information from its consumption. In general, nodes are not aware of who they are communicating with. Instead, nodes that are interested in data subscribe to the relevant topic; nodes that generate data publish to the relevant topic. There can be multiple publishers and subscribers to a topic. Topics are intended for unidirectional, streaming communication. 
 
 In other words, topics allow us to push data to or read data from.
