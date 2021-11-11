@@ -1,6 +1,3 @@
-
-# Development Machine Setup
-
 ## About
 This document contains valuable information on dockerized CARLA / TensorFlow setups.
 All instructions are tested for Ubuntu 20.04 with a NVIDIA RTX 3060 GPU, but should also
