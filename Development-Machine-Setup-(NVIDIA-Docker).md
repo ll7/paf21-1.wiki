@@ -36,13 +36,16 @@ in the Ubuntu UI will be required. Don't try out scripted approaches, most of th
 system and cause lots of tears. We can tell you from our own experience.
 
 1) Press the Windows key and type software
-![](https://github.com/ll7/paf21-1/tree/master/docs/img/open-software-settings-1.png)
+
+![](https://github.com/ll7/paf21-1/blob/master/docs/img/open-software-settings-1.png)
 
 2) Select the UI app for updating Ubuntu packages
-![](https://github.com/ll7/paf21-1/tree/master/docs/img/open-software-settings-2.png)
+
+![](https://github.com/ll7/paf21-1/blob/master/docs/img/open-software-settings-2.png)
 
 3) Navigate to the "Additional Drivers" tab and select a proprietary NVIDIA driver (here it's version 470 for desktop PCs)
-![](https://github.com/ll7/paf21-1/tree/master/docs/img/nvidia-driver-selection.png)
+
+![](https://github.com/ll7/paf21-1/blob/master/docs/img/nvidia-driver-selection.png)
 
 4) Once the setup is done, restart your PC, so the GPU driver changes apply
 
