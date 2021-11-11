@@ -1,4 +1,4 @@
-# Summary of Last Year's Project of Team 1
+# Summary of Last Year's Project of Team 1 ([source](https://github.com/ll7/psaf1))
 ## 1.Solved Tasks
 1. Automatically calculating routes
 2. Reaching the destination self sufficient
@@ -184,33 +184,29 @@ Stop Line Detector
 Stop Mark Detector
 - Used algorithm of previous year project WS19 
 - [YoloV3](https://viso.ai/deep-learning/yolov3-overview/)
-- Last Trained Model available [here](https://git.rz.uni-augsburg.de/luttkule/carla-praktikum-ws2019/-/blob/master/carla_object_recognition/yolo-obj_last.weights)
-- Uses RGB Camera data
 
-Traffic Light Detector
-- detects traffic lights and their current state
-- only looks at objects inside a perimeter of 100m (calculation heavy)
-- calulate distance to traffic light with the depth camera image
-- some traffic lights dont have a stop line
-- Semantic Segment Camera to draw bounding box around camera
-- Create Mask to select pixels from depth image
-- Calculate Distance from depth image
-- Extract traffic light status with [Resnet18](https://pytorch.org/hub/pytorch_vision_resnet/)
-- Trained model [available](https://github.com/ll7/psaf1/blob/master/psaf_ros/psaf_perception/models/traffic_sign-classifier-2021-01-19-09:53:51.pt)
-- Classification (Red, Green, Yellow, Backside)
-- Precision > 92%
-  
-Traffic Sign Detector
-- Detecting traffic signs and calculating distance
-- analog to traffic light detector (Theyy even copied the text from traffic light detector and forgot to replace traffic light with traffic signs)
-- Classification (Backside, speed_30, speed_60, speed_90, stop, speed_limit_30, speed_limit_40, speed_limit_60)
-- speed_x describes european speed limit signs
-- speed_limit_x describes american speed limit signs
-- Precision > 92%
 
-        Note: Resnet18(CNN 18 Layers) best trade off computation time vs precision 
-    
 ### 2.4 Steering
 #### 2.4.1 Task
+Controls steering and acceleration aswell as breaking
 #### 2.4.2 Communication
+This module gets instructions from local planner and converts them into CARLA ROS instructions
+
+Vehicle Control:
+- Publishes: 
+    - EgoVehicleControlInfo ([Documentation](https://carla.readthedocs.io/en/0.9.8/ros_msgs/#egovehiclecontrolinfomsg))
+
+Local Planner
+- Subscribed to:
+    - Twist
+        - describes velocity broken down into [linear] and [angular](https://en.wikipedia.org/wiki/Angular_velocity) 3D vectors
+
 #### 2.4.3 Modules
+
+Carla Twist PID Control:
+- Is version of the official carla_ackermann_control
+- converts AckermannDrive messages to CarlaEgoVehicleControl-messages
+- acceleration and breaking uses the PID Controller
+- steering angle get passed directly
+- Instead of AckermannDrive-messages they used Twist-messages
+- Instead of a PID- Controller they switched to a simpler P- Controller ([Paper comparing different controler](https://www.ijedr.org/papers/IJEDR1402230.pdf))
