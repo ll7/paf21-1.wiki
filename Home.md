@@ -13,3 +13,4 @@ Welcome to the paf21-1 wiki! Here's a quick overview over our articles.
 - [Development Machine Setup (NVIDIA Docker)](https://github.com/ll7/paf21-1/wiki/Development-Machine-Setup-(NVIDIA-Docker))
 - [CARLA ROS Bridge Tutorial](https://github.com/ll7/paf21-1/wiki/CARLA-ROS-Bridge-Tutorial)
 - [ROS Test Node for CARLA - First Walkthrough](https://github.com/ll7/paf21-1/wiki/ROS-Test-Node-for-CARLA---First-Walkthrough)
+- [Run ROS GUI Applications with Docker](https://github.com/ll7/paf21-1/wiki/Tutorial:-Run-ROS-GUI-Applications-with-Docker)
