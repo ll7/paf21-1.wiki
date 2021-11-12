@@ -7,7 +7,7 @@ server socket into the Docker container and allow accessing it.
 We're expecting you to run a Ubuntu 20.04 OS with Docker installed.
 
 ## Example ROS Node with GUI
-For configuring a ROS node requiring GUI access, we'll be launching
+For testing a ROS node that requires GUI access, we'll be launching
 the official ROS Docker image of the *Open Source Robotics Foundation*.
 This organization provides several pre-built Docker images that are
 open to use. Particularly we'll be using their osrf/ros:noetic-desktop-full-focal
