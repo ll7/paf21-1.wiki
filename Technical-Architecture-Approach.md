@@ -76,3 +76,6 @@ TODO: add an architecture diagram here ...
 - requirements.txt
 - ros_entrypoint.sh
 - README.md
+
+## Notes
+- rename "experiment" with "scenario"
