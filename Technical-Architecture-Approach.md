@@ -4,7 +4,7 @@
 **Issues with ROS:**
 - ROS build process is really complicated, it's almost impossible to get everything right when hacking all the ROS catkin commands into the console manually
 - ROS deployment is a real mess, there are binaries all over the place that need to be registered into the bash console, etc.
-- it's hard to decouple the components from each other -> modularity without modules being not independently deployable is useless!!!
+- it's hard to decouple the components from each other -> modularity without modules being independently deployable is useless!!!
 
 **Upsides of ROS:**
 - everything about ROS is properly Linux-scriptable
