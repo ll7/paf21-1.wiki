@@ -33,12 +33,12 @@
 - that means, nobody needs to actually build the Docker images locally, they can be pulled from GitHub instead
 - if a single test fails, none of the images get published until the system fulfills the requirements
 
-### 3) Experiments with Docker-Compose
-**Issues with Multi-Component Experiment Setups:**
-- launching the experiment is really fragile, depends largely on the host system
+### 3) Scenarios with Docker-Compose
+**Issues with Multi-Component Scenario Setups:**
+- launching a scenario is really fragile, depends largely on the host system
 - non-automated launch procedures can fail for reasons like not having configured the components correctly, etc.
 
-**Define Experiments as Docker-Compose:**
+**Define Scenarios as Docker-Compose:**
 - all components can be defined in a infrastructure-as-code like style
 - it forces developers to specify everything the system needs very explicitly, so it can run on any PC
 - the Docker images are built and evaluated server-side by GitHub, so just pull the latest version of each
@@ -50,9 +50,9 @@
 
 ### GitHub Repository Structure
 **Top-Level:**
-- experiments
-  - experiment 1
-  - experiment 2
+- scenarios
+  - scenario 1
+  - scenario 2
   - ...
 - ros-nodes
   - integration-tests
@@ -61,7 +61,7 @@
   - ...
 - README.md
 
-**Experiment:**
+**Scenario:**
 - config
   - some_settings.yml
   - some_launchfile.launch
@@ -76,6 +76,3 @@
 - requirements.txt
 - ros_entrypoint.sh
 - README.md
-
-## Notes
-- rename "experiment" with "scenario"
