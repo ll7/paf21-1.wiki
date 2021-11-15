@@ -8,6 +8,7 @@ Welcome to the paf21-1 wiki! Here's a quick overview over our articles.
 - [Summary: Last Year's Team 1](https://github.com/ll7/paf21-1/wiki/Summary-of-Last-Year's-Project-of-Team-1)
 - [Summary: Last Year's Team 2](https://github.com/ll7/paf21-1/wiki/Summary-of-Last-Year's-Project-of-Team-2)
 - [Summary: Tesla's Approach](https://github.com/ll7/paf21-1/wiki/Summary:-Tesla's-Self-Driving-Approach)
+- [Technical Architecture Approach](https://github.com/ll7/paf21-1/wiki/Technical-Architecture-Approach)
 
 ## Setups & Tutorials
 - [Development Machine Setup (NVIDIA Docker)](https://github.com/ll7/paf21-1/wiki/Development-Machine-Setup-(NVIDIA-Docker))
