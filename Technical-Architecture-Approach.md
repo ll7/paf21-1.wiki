@@ -46,7 +46,7 @@
 ## Possible Implementation
 
 ### Architecture Diagram
-TODO: add an architecture diagram here ...
+![](https://github.com/ll7/paf21-1/blob/master/imgs/paf_architecture.png)
 
 ### GitHub Repository Structure
 **Top-Level:**
