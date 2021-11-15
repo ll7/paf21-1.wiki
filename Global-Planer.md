@@ -1,7 +1,7 @@
 # Global Planer
 
 ## First Draft Global Planner
-The global planer consists of the path Provider, Map Manager and a reinforcement learing part.  
+The global planer consists of the path Provider, Map Manager and a reinforcement learning part.  
 ![](https://github.com/ll7/paf21-1/blob/master/imgs/Global%20Planer.png)
 
 ### Path Provider: 
@@ -10,6 +10,8 @@ Plans the route from the Start position to the destination with the given weighe
 ### Map Manger: 
 Saves and calculate weighed Edges and Route info and provide the map for Path Provider. 
 
+### Reinforcement learning
+In every step the weight of a lanelet will be updated. Depending on the actual traffic situation and traffic light situation. 
 
 ### Input 
 - GPS
