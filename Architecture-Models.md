@@ -41,6 +41,7 @@ In the following, different architecture models are shown. The models include th
 ![](https://github.com/ll7/paf21-1/blob/master/imgs/architecture1.png)
 
 ## 2. Draft
+![](https://github.com/ll7/paf21-1/blob/master/imgs/architecture2.png)
 
 ## 3. Draft
 
