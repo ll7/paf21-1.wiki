@@ -76,8 +76,7 @@ In the following, different architecture models are shown. The models include th
 - Model-Based Predictive Control (MPC), in which a cost function is optimized along a predefined time horizon 
 
 ## Train Methods
-- Resnet-18
-- RL : Rainbow-IQN Ape-X
+- RL : Rainbow-IQN Ape-X w/ Resnet-18
 
 # Literature 
 
