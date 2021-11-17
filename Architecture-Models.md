@@ -39,7 +39,7 @@ This section lists the core components for the autonomous vehicle:
 In the following, different architecture models are shown. The models include the relevant components elaborated from previous issues and literature.
 
 
-## 1.Draft:  
+## 1. Draft
 ![](https://github.com/ll7/paf21-1/blob/master/imgs/architecture1.png)
 
 ## 2. Draft
