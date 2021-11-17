@@ -72,7 +72,8 @@ In the following, different architecture models are shown. The models include th
 
 
 ## Steering
-- [Stanley method](https://dingyan89.medium.com/three-methods-of-vehicle-lateral-control-pure-pursuit-stanley-and-mpc-db8cc1d32081)
+- Stanley method [1](https://dingyan89.medium.com/three-methods-of-vehicle-lateral-control-pure-pursuit-stanley-and-mpc-db8cc1d32081), 
+[2](https://journals.sagepub.com/doi/full/10.1177/1729881420974852)
 - Model-Based Predictive Control (MPC), in which a cost function is optimized along a predefined time horizon 
 
 ## Train Methods
