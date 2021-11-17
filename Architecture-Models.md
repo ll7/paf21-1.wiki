@@ -72,14 +72,18 @@ In the following, different architecture models are shown. The models include th
 
 
 ## Steering
-- Stanley method
+- [Stanley method](https://dingyan89.medium.com/three-methods-of-vehicle-lateral-control-pure-pursuit-stanley-and-mpc-db8cc1d32081)
 - Model-Based Predictive Control (MPC), in which a cost function is optimized along a predefined time horizon 
 
+## Train Methods
+- Resnet-18
+- RL : Rainbow-IQN Ape-X
 
 # Literature 
 
 - [Development of Autonomous Car—Part I](https://ieeexplore.ieee.org/document/6809196)
 - [Development of Autonomous Car—Part II](https://ieeexplore.ieee.org/document/7056521)
-- [Team LRM-B](https://arxiv.org/pdf/2010.12598.pdf)
-- [Team Marln](https://arxiv.org/pdf/1911.10868v2.pdf)
+- Winners of First CARLA Autonomous Driving Challenge
+    - [Team LRM-B](https://arxiv.org/pdf/2010.12598.pdf)
+    - [Team Marln](https://arxiv.org/pdf/1911.10868v2.pdf)
 - [Motion Planning for Automated Vehicles in Mixed Traffic](https://arxiv.org/pdf/1708.06962.pdf)
