@@ -10,7 +10,7 @@ Welcome to the paf21-1 wiki! Here's a quick overview over our articles.
 - [Summary: Tesla's Approach](https://github.com/ll7/paf21-1/wiki/Summary-%E2%80%90-Tesla's-Self-Driving-Approach)
 - [Technical Architecture Approach](https://github.com/ll7/paf21-1/wiki/Technical-Architecture-Approach)
 - [Architecture Models](https://github.com/ll7/paf21-1/wiki/Architecture-Models)
-- [Global Planner](https://github.com/ll7/paf21-1/wiki/Global-Planer)
+- [Global Planner](https://github.com/ll7/paf21-1/wiki/Global-Planner)
 
 ## Setups & Tutorials
 - [Development Machine Setup (NVIDIA Docker)](https://github.com/ll7/paf21-1/wiki/Development-Machine-Setup-(NVIDIA-Docker))
