@@ -2,7 +2,7 @@
 
 ## First Draft Global Planner
 The global planner consists of the path Provider, Map Manager and a reinforcement learning part.  
-![](https://github.com/ll7/paf21-1/blob/master/imgs/Global%20Planner.png)
+![](https://github.com/ll7/paf21-1/blob/master/imgs/Global%20Planer.png)
 
 ### Path Provider: 
 Plans the route from the Start position to the destination with the given weighed edges from the Map Manager. After calculation the shortest path it sends the Route Info to the local planner. 
