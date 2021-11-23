@@ -51,7 +51,22 @@ Groups to assign:
 - sambashare
 - docker
 
+```sh
+sudo usermod -aG adm <username>
+sudo usermod -aG cdrom <username>
+sudo usermod -aG sudo <username>
+sudo usermod -aG dip <username>
+sudo usermod -aG plugdev <username>
+sudo usermod -aG lpadmin <username>
+sudo usermod -aG lxd <username>
+sudo usermod -aG sambashare <username>
+sudo usermod -aG docker <username>
+```
+
 *Note: You need a reboot to make the changes apply.*
+```sh
+sudo reboot
+```
 
 ## Validate User Group Assignment
 After a reboot, you can log into the account you've just created.
