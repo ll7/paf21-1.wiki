@@ -4,10 +4,31 @@ Then issue following command to create a new user account.
 It will prompt you several settings like display username, password, etc.
 
 ```sh
-sudo useradd <username>
+sudo adduser <username>
 ```
 
-TODO: screenshot of interactive terminal prompt
+The interactive prompts will look something like this:
+
+```text
+sudo adduser troestma
+Adding user `troestma' ...
+Adding new group `troestma' (1002) ...
+Adding new user `troestma' (1002) with group `troestma' ...
+Creating home directory `/home/troestma' ...
+Copying files from `/etc/skel' ...
+New password: 
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for troestma
+Enter the new value, or press ENTER for the default
+	Full Name []: Marco Tröster
+	Room Number []: 
+	Work Phone []: 
+	Home Phone []: 
+	Other []: 
+chfn: name with non-ASCII characters: 'Marco Tröster'
+Is the information correct? [Y/n] y
+```
 
 ## Assign User Account to Groups
 Now you've got a blank user account. The problem with this is that
