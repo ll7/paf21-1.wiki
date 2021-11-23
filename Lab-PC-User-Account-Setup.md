@@ -83,3 +83,71 @@ An example output looks something like this:
 uid=<userid>(<username>) gid=<userid>(<username>) groups=<userid>(<username>),4(adm),
 24(cdrom),27(sudo),30(dip),46(plugdev),120(lpadmin),132(lxd),133(sambashare),136(docker)
 ```
+
+## GitHub SSH Key Generation
+Next, we need to set up a SSH key to securely communicate with the GitHub servers.
+GitHub more and more enforces a higher security policy, forbidding just plain
+username + password sign-ins and requiring a 2FA. Using a SSH key simplifies
+this a lot because you only have to enter you passphrase once you connect
+to GitHub after each user account login.
+
+```sh
+ssh-keygen -t ed25519 -C <email-address>
+```
+
+The interaction with the command prompt might look like this:
+
+```text
+Generating public/private ed25519 key pair.
+Enter file in which to save the key (/home/<username>/.ssh/id_ed25519): 
+Enter passphrase (empty for no passphrase): ************
+Enter same passphrase again: ************
+Your identification has been saved in /home/<username>/.ssh/id_ed25519
+Your public key has been saved in /home/<username>/.ssh/id_ed25519.pub
+The key fingerprint is:
+SHA256:6DVibu/kOsHhNtCS3t82JUuCC7ouu3MtitImaOLRANg <email-address>
+The key's randomart image is:
++--[ED25519 256]--+
+|                 |
+|..               |
+|o E  o           |
+|.   + o.         |
+| . . *+oS        |
+|  o o+Oo..o .    |
+|.o + o+=.+ +     |
+|O.B ..o+. =      |
+|X%oo  .++. .     |
++----[SHA256]-----+
+```
+
+## GitHub SSH Key Registration
+Now, you need to register your **public** SSH key on GitHub.
+Print you key to the console and copy it.
+
+```sh
+cat ~/.ssh/id_ed25519.pub
+```
+
+Then log into GitHub and navigate to the user account settings:
+User Account -> Settings -> SSH and GPG Keys -> New SSH Key.
+Insert the copied SSH key there. The SSH connection should work now.
+
+## GitHub Repository Clone + Setup
+Finally you can clone you own copy of the Git repository and set it up
+for meeting your needs. Therefore clone the repo, and register your
+username and email which gets appended to your git commits to identify
+the authorship of your commits.
+
+```sh
+git clone ssh://git@github.com/ll7/paf21-1
+cd paf21-1
+git config --local user.name <full username>
+git config --local user.email <email>
+```
+
+After all the configuration is done, you can test you git setup
+by executing this command:
+
+```sh
+git remote update
+```
