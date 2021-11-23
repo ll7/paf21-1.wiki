@@ -3,6 +3,7 @@ Welcome to the paf21-1 wiki! Here's a quick overview over our articles.
 ## Participation and Collaboration
 - [Definition of Done](https://github.com/ll7/paf21-1/wiki/Definition-of-Done)
 - [Development Workflow](https://github.com/ll7/paf21-1/wiki/Development-Workflow)
+- [Ubuntu Account + GitHub Setup](https://github.com/ll7/paf21-1/wiki/Lab-PC-User-Account-Setup)
 
 ## Research Articles
 - [Summary: Last Year's Team 1](https://github.com/ll7/paf21-1/wiki/Summary-of-Last-Year's-Project-of-Team-1)
