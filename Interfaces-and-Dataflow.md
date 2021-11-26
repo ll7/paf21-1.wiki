@@ -3,31 +3,31 @@
 ## Global & Local Planner + Vehicle Control 
 
 ### Global Planner: 
-**Subscribe: **
+Subscribe:
 - GPS Signal (Point, Orientation)
 - Human Interface (Target Position)
 - Driving Metadata (for Reinforcement learning)
 - Recalculate new Route (send blocked Route)
 
-**Publish:**
+Publish:
 - Global route (Set of points, context) 
 
 ### Local Planner 
-**Subscribe: **
+Subscribe:
 - GPS Signal (Point, Orientation)
 - Perception
 
-**Publish:**
+Publish:
 - Driving Metadata (for Reinforcement learning)
 - Recalculate new Route (send blocked Route)
 - Local route (Set of points, context) 
 
 ### Vehicle Control 
-**Subscribe:**
+Subscribe:
 - Local route (Set of points, context) 
 - GPS Signal (Point, Orientation) 
 
-**Publish:**
+Publish:
 - Ackermann Signals
 
 ![](https://github.com/ll7/paf21-1/blob/master/imgs/interfaces-and-dataflow.png)
