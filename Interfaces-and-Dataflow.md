@@ -1,5 +1,5 @@
 # Interfaces
-
+![](https://github.com/ll7/paf21-1/blob/master/imgs/interfaces-and-dataflow.png)
 ## Global & Local Planner + Vehicle Control 
 
 ### Global Planner: 
@@ -30,4 +30,3 @@ Subscribe:
 Publish:
 - Ackermann Signals
 
-![](https://github.com/ll7/paf21-1/blob/master/imgs/interfaces-and-dataflow.png)
