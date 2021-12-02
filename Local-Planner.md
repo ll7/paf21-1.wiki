@@ -1,7 +1,6 @@
 # Local Planner
 
 ## First Draft Local Planner
-The Local planner  
 
 ### Route Planner: 
 Receives global route from Global Planner and manipulates it according to the perceived surroundings. The route planner regularly checks which part of the route the car is driving at the moment and removes parts preceding waypoints from the route. In addition to that this class also calls other modules to callculate short term route changes, e.g. overtaking, readjusting the lane, driving ideal line. 
