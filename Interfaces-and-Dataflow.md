@@ -1,9 +1,32 @@
 # Interfaces
-The interface and Dataflow diagrams are not flixed but should only be edited in consultation with the rest of the Team. 
+The interface and dataflow diagrams are not fix yet, but should only be edited in
+consultation with the rest of the team.
 
-## Global & Local Planner + Vehicle Control 
-It's planned that in this iteration, the message from global planner could be directly interpretet from vehicle controller. Therefore local and global planner uses the same message type for communication. The local planner is used enrich or alter the global planner data. The global planner provides a baseline of waypoint and information. The local planner uses the Perception layer to create a model of the surrounding area to make decisions for the next points of the route. This decisions will add or remove points from the route or will trigger a recalculation by the global planner. The local planner will forward a subset of the route to the driving controller so the driving controller can generate fitting Vehicle Control Messages. Message types are definened in the following picture. 
+## Global & Local Planner + Vehicle Control
+It's suggested that the global and local planner share the same output data format
+such that the routing messages can be directly interpreted by the vehicle controller.
+This decision is based on the fact that we're given map data of a sufficiently
+good quality, allowing for rudimentary driving based on the global routing information.
+
+Even though providing the same output format, global and local planner follow very
+different goals. The global planner's responsibility is to process map data and
+transform this into some kind of live-navigation information. In case there's an
+incident like e.g. a blocked road, the navigation component needs to recalculate.
+
+In contrast, the local planner tries to project the suggested route into the real
+world by processing various sensor data, making decisions based on its environment.
+The overall goal of the local planner is to enrich or alter the route suggested
+by the global planner to achieve an enhanced driving performance. E.g. driving
+rules such as "stop at a red traffic light" or "right before left" are enforced
+by the local planner. Moreover, the local planner will forward a localized subset
+of the route to the vehicle controller that's ready for driving.
+
+The vehicle controller processes information such as route waypoints and target speed
+and transforms it into actual driving signals. It uses abstractions to model the
+physical behavior of the car. The message types are outlined in the following picture.
+
 ![](https://github.com/ll7/paf21-1/blob/master/imgs/interfaces-and-dataflow.png)
+
 ### Global Planner: 
 Subscribe:
 - GPS Signal (Point, Orientation)
@@ -31,4 +54,3 @@ Subscribe:
 
 Publish:
 - Ackermann Signals
-
