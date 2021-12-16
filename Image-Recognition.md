@@ -11,4 +11,19 @@ For traffic light detection we use three sensors:
 With the help of [OpecCV](https://pypi.org/project/opencv-python/) semantic image [1] is used to retrieve traffic lights encountered along the way and group them.
 Then, mask is applied on RGB image to find the nearest traffic lights [2] and detect color using brightness [3].
 
+
+
 Depth image is used to calculate distance in meters to previously detected traffic lights.
+
+1:
+
+![](https://github.com/ll7/paf21-1/blob/master/imgs/trafficlight_detection_rgb.png)
+
+2:
+
+
+![](https://github.com/ll7/paf21-1/blob/master/imgs/trafficlight_detection_tl.png) 
+
+3:
+
+![](https://github.com/ll7/paf21-1/blob/master/imgs/trafficlight_detection_brightness.png).
