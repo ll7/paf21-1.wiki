@@ -13,6 +13,12 @@ Welcome to the paf21-1 wiki! Here's a quick overview over our articles.
 - [Architecture Models](https://github.com/ll7/paf21-1/wiki/Architecture-Models)
 - [Global Planner](https://github.com/ll7/paf21-1/wiki/Global-Planner)
 
+## Components / Sub-Components
+- [Global-Planner](https://github.com/ll7/paf21-1/wiki/Global-Planner)
+- [Local-Planner](https://github.com/ll7/paf21-1/wiki/Local-Planner)
+  - [Image-Recognition](https://github.com/ll7/paf21-1/wiki/Image-Recognition)
+- [Vehicle-Controller](https://github.com/ll7/paf21-1/wiki/Vehicle-Controller)
+
 ## Setups & Tutorials
 - [Development Machine Setup (NVIDIA Docker)](https://github.com/ll7/paf21-1/wiki/Development-Machine-Setup-(NVIDIA-Docker))
 - [CARLA ROS Bridge Tutorial](https://github.com/ll7/paf21-1/wiki/CARLA-ROS-Bridge-Tutorial)
