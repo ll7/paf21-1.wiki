@@ -1,5 +1,5 @@
 ## About
-The Vehicle Controller translates a given set of waypoints, a target velocity
+The Vehicle Controller translates a given set of waypoints, the target velocity
 and some car sensor data like 
 into actionable driving signals that can be sent to the CARLA simulator.
 Its' main tasks are steering and speed control.
