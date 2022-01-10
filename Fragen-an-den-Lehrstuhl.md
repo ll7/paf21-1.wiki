@@ -3,3 +3,4 @@
 - Welche Verkehrsregeln gelten? 
 - Wie verbinden wir uns in Competition Manager? 
 - Wie weit von der Ampel darf man halten?
+- Muessen wir am Zielpunkt anhalten oder ankommen?
