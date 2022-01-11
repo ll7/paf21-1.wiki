@@ -48,6 +48,15 @@ system and cause lots of tears. We can tell you from our own experience.
 
 *Note: Don't waste any time thinking about using the open-source driver, it's not working!!!*
 
+## Install Git
+Before diving into the Docker section, we need to set up git for pulling the source code.
+This is mostly required because Ubuntu 20.04 doesn't ship with Git LFS which is required
+to synchronize large binary files like pre-trained AI models, training datasets, etc.
+
+```sh
+sudo apt-get update && sudo apt-get install -y git git-lfs
+```
+
 ## Install Docker with NVIDIA GPU Support
 Next, we install Docker for building images and launching containers
 (care, the last command reboots your system).
