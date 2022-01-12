@@ -145,6 +145,12 @@ git config --local user.name <full username>
 git config --local user.email <email>
 ```
 
+### Since there are some large files in the repo, they were push with [Git Large File Storage](https://git-lfs.github.com), we must need to setup one:
+1. use the link above to download directory
+2. Go into the directory and install _install.sh_ file (sudo ./install.sh on Linux)
+3. In that directory use `git lfs install`
+4. Pull everything from repo again `git lfs pull`
+
 After all the configuration is done, you can test you git setup
 by executing this command:
 
