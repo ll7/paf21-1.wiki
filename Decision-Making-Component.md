@@ -2,11 +2,25 @@
 ## Finite-state machine for speed control 
 Dependent of the state of Traffic Lights, if the Road are free and the Target/ Speedlimit the state change to another.  
 * States: Accelerate, Break, Keep_Velocity
+
+<img src="https://github.com/ll7/paf21-1/blob/master/imgs/speed_state.png" alt="" width="600"/>
+
+
 ## Finite-state machine for Maneuvers 
 Activate all Components needed for the states
 * States: Left-Turn, Right-Turn, Strait, Calculate new Route, (U-Turn)
 
+<img src="https://github.com/ll7/paf21-1/blob/master/imgs/Maneuver_State_Machine.png" alt="" width="600"/>
+
+# Research 
+For Maneuvers we often see State machines like the following picture, based on this and similar pictures we think of our own state machine.  
+<img src="https://github.com/ll7/paf21-1/blob/master/imgs/state_machine_rerearch.png" alt="" width="600"/>
+
+Different State Machines can work together. 
+<img src="https://github.com/ll7/paf21-1/blob/master/imgs/state_machine_rerearch2.png" alt="" width="600"/>
+
 # Possible Decision-Making Components
+
 ### Finite State Machine 
 A finite-state machine (FSM) or finite-state automaton (FSA, plural: automata), finite automaton, or simply a state machine, is a mathematical model of computation. It is an abstract machine that can be in exactly one of a finite number of states at any given time. The FSM can change from one state to another in response to some inputs; the change from one state to another is called a transition. An FSM is defined by a list of its states, its initial state, and the inputs that trigger each transition. Finite-state machines are of two types—deterministic finite-state machines and non-deterministic finite-state machines. A deterministic finite-state machine can be constructed equivalent to any non-deterministic one. 
 
