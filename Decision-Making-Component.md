@@ -1,10 +1,10 @@
 # Our Implementation 
 ## Finite-state machine for speed control 
-Dependent of the state of Traffic Lights, if the Junctions are free and the Target/ Speedlimit the state change to another.  
-* States: Stop, Accelerate, Break, Keep_Velocity
-## Finite-state machine for Modules 
+Dependent of the state of Traffic Lights, if the Road are free and the Target/ Speedlimit the state change to another.  
+* States: Accelerate, Break, Keep_Velocity
+## Finite-state machine for Maneuvers 
 Activate all Components needed for the states
-* States: Left-Turn, Right-Turn, Strait, U-Turn, Overtake
+* States: Left-Turn, Right-Turn, Strait, Calculate new Route, (U-Turn)
 
 # Possible Decision-Making Components
 ### Finite State Machine 
@@ -26,12 +26,13 @@ A Markov chain or Markov process is a stochastic model describing a sequence of 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Markovkate_01.svg/220px-Markovkate_01.svg.png)
 
-+ 
-        * possible implementation after Finite State Machine 
-        * 
+    + 
+        * possible implementation after Finite State Machine
+        * better results? 
+
     -
-        * 
-        *       
+        * percentages not clear
+        * additional work to implement       
 ### Decision Tree 
 A decision tree is a decision support tool that uses a tree-like model of decisions and their possible consequences, including chance event outcomes, resource costs, and utility. It is one way to display an algorithm that only contains conditional control statements.
 Decision trees are commonly used in operations research, specifically in decision analysis, to help identify a strategy most likely to reach a goal, but are also a popular tool in machine learning. 
