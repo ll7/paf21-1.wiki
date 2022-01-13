@@ -6,4 +6,5 @@ Instead of building the normal scenario go use the ros_check_scenario docker-com
 
 ```sh
 cd scenarios/ros_check_scenario/
+docker-compose up -d
 ```
