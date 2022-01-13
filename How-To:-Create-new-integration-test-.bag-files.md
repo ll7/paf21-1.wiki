@@ -24,3 +24,5 @@ wget -O ./recording/recording_4.bag <link to recording_4.bag>
 wget -O ./recording/recording_5.bag <link to recording_5.bag>
 docker-compose -f integration-tests-compose.yml up --abort-on-container-exit
 ```
+
+make sure to to copy this changes into [/.github/workflows/ci-build.yml](https://github.com/ll7/paf21-1/blob/master/.github/workflows/ci-build.yml)
