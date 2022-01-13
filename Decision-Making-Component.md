@@ -98,3 +98,7 @@ Game theory is the study of mathematical models of strategic interactions among 
         * predict behavior of other drivers
     -
         * not feasible for our NPCs? 
+
+## Conclusion
+
+We decided to model our speed and maneuver decision making seperately because we found different approaches for each task. Generally speaking we started by implementing them as finite state machines, because we think that we dont have any data uncertainty. If our assumption prevails, we should be able to have a solid state transition model with clearly defined rules on the inputs. The first implementation of the speed state machine supports this assumption. We designed it to have the Markov Property, so we could try out reinforment learning approaches.
