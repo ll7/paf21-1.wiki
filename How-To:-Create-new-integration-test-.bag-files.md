@@ -16,11 +16,11 @@ Upload the files to your prefered hoster (We used the Uni Augsburg Megastore) an
 ```sh
 cd components
 mkdir recording
-wget -O ./recording/recording_0.bag https://megastore.rz.uni-augsburg.de/get/2FkMSiLkR1/
-wget -O ./recording/recording_1.bag https://megastore.rz.uni-augsburg.de/get/Vzfjj9atqL/
-wget -O ./recording/recording_2.bag https://megastore.rz.uni-augsburg.de/get/jl73avCFAM/
-wget -O ./recording/recording_3.bag https://megastore.rz.uni-augsburg.de/get/DWQcmFd7Jh/
-wget -O ./recording/recording_4.bag https://megastore.rz.uni-augsburg.de/get/b02fO4jaLY/
-wget -O ./recording/recording_5.bag https://megastore.rz.uni-augsburg.de/get/PvlkhB_lqn/
+wget -O ./recording/recording_0.bag <link to recording_0.bag>
+wget -O ./recording/recording_1.bag <link to recording_1.bag>
+wget -O ./recording/recording_2.bag <link to recording_2.bag>
+wget -O ./recording/recording_3.bag <link to recording_3.bag>
+wget -O ./recording/recording_4.bag <link to recording_4.bag>
+wget -O ./recording/recording_5.bag <link to recording_5.bag>
 docker-compose -f integration-tests-compose.yml up --abort-on-container-exit
 ```
