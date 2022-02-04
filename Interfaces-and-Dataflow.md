@@ -1,8 +1,51 @@
 # Interfaces
-The interface and dataflow diagrams are not fix yet, but should only be edited in
-consultation with the rest of the team.
+<details>
+<summary>Old interface</summary>
+<img src="https://github.com/ll7/paf21-1/blob/master/imgs/interfaces-and-dataflow.png" alt="" width="600"/>
+</details>
 
-## Global & Local Planner + Vehicle Control
+TODO 
+
+# ROS Subscriber and Publisher
+## Global & Local Planner/ Vehicle Control Interfaces
+
+### Global Planner: 
+Subscribe:
+- GPS Signal (Point, Orientation)
+- Human Interface (Target Position)
+- Driving Metadata (for Reinforcement learning)
+- Recalculate new Route (send blocked Route)
+
+Publish:
+- Global route (Set of points, context) 
+
+### Perception
+Subscribe:
+- Sensors (RGB, Depth, Semantic)
+
+Publish:
+- tld_info_publisher
+- object_info_publisher
+
+
+### Local Planner/ Vehicle Control 
+Subscribe:
+- GPS Signal (Point, Orientation)
+- Perception (traffic_lights, object)
+- Global route
+
+Publish:
+- Driving Metadata (for Reinforcement learning) **Not Implemented**
+- Recalculate new Route 
+- send blocked Route **Not Implemented**
+- Local route (Set of points, context) 
+- Ackermann Signals
+
+
+### Old Implementation
+<details>
+  <summary>Old Idea</summary>
+
 It's suggested that the global and local planner share the same output data format
 such that the routing messages can be directly interpreted by the vehicle controller.
 This decision is based on the fact that we're given map data of a sufficiently
@@ -26,6 +69,7 @@ and transforms it into actual driving signals. It uses abstractions to model the
 physical behavior of the car. The message types are outlined in the following picture.
 
 ![](https://github.com/ll7/paf21-1/blob/master/imgs/interfaces-and-dataflow.png)
+
 
 ### Global Planner: 
 Subscribe:
@@ -54,3 +98,5 @@ Subscribe:
 
 Publish:
 - Ackermann Signals
+
+</details>
