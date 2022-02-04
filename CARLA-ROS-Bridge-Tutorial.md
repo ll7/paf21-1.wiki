@@ -101,6 +101,3 @@ as a specific launchfile executing all the commands in one go.
 ```sh
 roslaunch carla_ros_bridge carla_ros_bridge_with_example_ego_vehicle.launch
 ```
-
-## All-in-one Launch for Ackermann Control
-TODO: add a launchfile for doing this more conveniently (currently there is none)
