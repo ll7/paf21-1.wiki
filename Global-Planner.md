@@ -1,10 +1,12 @@
 # Global Planner
 
-## TODO XODR Implementation
+## Read XODR-File
+TODO
 
 We use the XODR-files for getting all information to plan and enhance our route
 
-## TODO Actual Implementation
+## Our Implementation
+TODO
 
 After reading XODR-file we calculate with help of the dijkstra-algorithem the shortest path prom start to the end position. Afterward we interpolate and enhance the points with metadata. Finally we send the data via ROS to the local planner. 
 
