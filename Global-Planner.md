@@ -14,6 +14,9 @@ After reading XODR-file we calculate with help of the dijkstra-algorithem the sh
 
 ## Problems and achievements
 
+<details>
+  <summary>Details</summary>
+
 ### Clearly Structured Code (Refactoring)
 The XODR file parser uses Python dataclasses for type checking. As a side effect, the
 data structure is more tangible than before.
@@ -77,8 +80,13 @@ everything works as expected (see following section).
 - the route planning might be implemented as ROS service
 - for further detail, see #41, #42
 
+</details>
 
 ## First Draft Global Planner
+
+<details>
+  <summary>Details</summary>
+
 The global planner consists of the path Provider, Map Manager and a reinforcement learning part.  
 <img src="https://github.com/ll7/paf21-1/blob/master/imgs/Global%20Planer.png" alt="" width="600"/>
 
@@ -105,3 +113,4 @@ In every step the weight of a lanelet will be updated. Depending on the actual t
 ### Output
 - Route Info (Waypoints, actual-lane, possible-lanes, legal-speed, dist_next_Traffic_Light, end_of_Road_section)
 
+</details>
