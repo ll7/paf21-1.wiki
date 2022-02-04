@@ -1,5 +1,6 @@
 ## Image Recognition (First Draft)
-
+<details>
+  <summary>Details</summary>
 ### Trafficlight Detection
 
 For traffic light detection we use three sensors:
@@ -27,3 +28,9 @@ Depth image is used to calculate distance in meters to previously detected traff
 3:
 
 ![](https://github.com/ll7/paf21-1/blob/master/imgs/trafficlight_detection_brightness.png).
+
+</details>
+
+## Image Recognition
+
+ TODO 
