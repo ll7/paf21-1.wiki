@@ -1,6 +1,11 @@
-# Local Planner
+# Lane Keeping Assistant
+
+We don't use it because from the global planner we get way-points that are completely in the middle of the lane.
 
 ## First Draft Local Planner
+
+<details>
+  <summary>Details</summary>
 
 ### Route Planner: 
 Receives global route from Global Planner and manipulates it according to the perceived surroundings. The route planner regularly checks which part of the route the car is driving at the moment and removes parts preceding waypoints from the route. In addition to that this class also calls other modules to callculate short term route changes, e.g. overtaking, readjusting the lane, driving ideal line. 
@@ -36,3 +41,4 @@ This function chooses the lines closest to the middle of the image at y = image_
 
 ### Output
 - Route Info Batch (Position, ...)
+</details>
