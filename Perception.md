@@ -1,4 +1,4 @@
-## Image Recognition (First Draft)
+### Image Recognition (First Draft)
 <details>
   <summary>Details</summary>
 ### Trafficlight Detection
