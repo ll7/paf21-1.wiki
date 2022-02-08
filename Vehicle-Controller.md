@@ -4,14 +4,19 @@ and some car sensor data like
 into actionable driving signals that can be sent to the CARLA simulator.
 Its' main tasks are steering and speed control.
 
-## Speed Control
+## First draft
+
+<details>
+<summary>Click here for details</summary>
+
+### Speed Control
 For controlling the velocity, we figured out a rather simple approach. As the 
 Ackermann Controller already provides some kind of PID, it seems to be sufficient
 to just forward the target velocity. Of course there will be further experiments
 on manipulating the acceleration property, which the Ackermann Controller exposes
 as well. But for a first prototype, this simple approach seems sufficient.
 
-## Steering Control
+### Steering Control
 For steering, there had to be done some maths. It turns out that there's a rather
 simple but powerful approach to computing the steering angle. All it takes is
 capturing the vehicle's position + orientation and the next waypoint to aim at.
@@ -26,7 +31,7 @@ Of course this is really a simple approach for modeling the car, but it seems
 to work quite well. In some further tasks, we'll be figuring out if applying
 more complex vehicle models can bring additional enhancements.
 
-## Interfaces
+### Interfaces
 Following data interfaces are used for inter-component communication:
 
 ### CARLA Sensor Topics
@@ -49,3 +54,13 @@ Following data interfaces are used for inter-component communication:
 | Topic | Message Type | Description |
 | ----- | ------------ | ----------- |
 | /carla/<vehicle_name>/ackermann_cmd | ackermann_msgs/AckermannDrive | The target speed to be achieved by continuous regulations |
+
+</details>
+
+## Speed Control
+
+TODO 
+
+## Steering Control
+
+TODO
