@@ -15,9 +15,10 @@ Welcome to the paf21-1 wiki! Here's a quick overview over our articles.
 
 ## Components / Sub-Components
 - [Global-Planner](https://github.com/ll7/paf21-1/wiki/Global-Planner)
-- [Local-Planner (TODO)](https://github.com/ll7/paf21-1/wiki/Local-Planner)
-  - [Image-Recognition](https://github.com/ll7/paf21-1/wiki/Image-Recognition)
+- [Local-Planner](https://github.com/ll7/paf21-1/wiki/Local-Planner)
   - [Vehicle-Controller](https://github.com/ll7/paf21-1/wiki/Vehicle-Controller)
+  - [Decision-Making-Component](https://github.com/ll7/paf21-1/wiki/Decision-Making-Component)
+- [Perception](https://github.com/ll7/paf21-1/wiki/Perception)
 
 ## Setups & Tutorials
 - [Development Machine Setup (NVIDIA Docker)](https://github.com/ll7/paf21-1/wiki/Development-Machine-Setup-(NVIDIA-Docker))
