@@ -2,7 +2,7 @@
 ## Finite-state machine for speed control 
 Dependent of the state of Traffic Lights, if the Road are free and the Target/ Speedlimit the state change to another.  
 * States: Accelerate, Break, Keep_Velocity
-
+* In the actual implementation Yellow is handled like Red.
 <img src="https://github.com/ll7/paf21-1/blob/master/imgs/speed_state.png" alt="" width="400"/>
 
 
