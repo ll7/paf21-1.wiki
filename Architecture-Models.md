@@ -136,7 +136,7 @@ TODO
   - scenario 1
   - scenario 2
   - ...
-- ros-nodes
+- components
   - integration-tests
   - node 1
   - node 2
@@ -145,8 +145,8 @@ TODO
 
 **Scenario:**
 - config
-  - some_settings.yml
-  - some_launchfile.launch
+  - some\_settings.yml
+  - some\_launchfile.launch
   - ...
 - docker-compose.yml
 - README.md
@@ -156,8 +156,31 @@ TODO
   - common ROS node file structure ...
 - Dockerfile
 - requirements.txt
-- ros_entrypoint.sh
+- ros\_entrypoint.sh
 - README.md
+
+**ROS Node Structure:**
+- lauch
+  - <node\_name>.launch
+- srv
+  - some CMake project for compiling a custom *.srv message ...
+- src
+  - <node\_name>
+    - main.py
+    - \_\_init\_\_.py
+    - more python code ...
+  - tests
+    - <test\_node\_name>
+      - \_\_init\_\_.py (empty)
+      - conftest.py (empty)
+      - pytest.ini (empty)
+      - test\_my\_module.py
+      - more pytest files
+    - \_\_init\_\_.py
+- CMakeLists.txt
+- package.xml
+- setup.cfg
+- setup.py
 
 # List of Approaches
 
