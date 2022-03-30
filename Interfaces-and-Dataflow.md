@@ -1,11 +1,11 @@
-# Interfaces
+# Interfaces (old)
 <details>
-<summary>Old interface</summary>
+<summary>Old interface till 01.01.2022 </summary>
 <img src="https://github.com/ll7/paf21-1/blob/master/imgs/interfaces-and-dataflow.png" alt="" width="600"/>
 </details>
 
-TODO 
-
+<details>
+<summary>Old interface till 20 March 2022</summary>
 # ROS Subscriber and Publisher
 ## Global & Local Planner/ Vehicle Control Interfaces
 
@@ -99,4 +99,5 @@ Subscribe:
 Publish:
 - Ackermann Signals
 
+</details>
 </details>
