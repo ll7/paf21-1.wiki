@@ -1,5 +1,5 @@
 ## About
-The Vehicle Controller (driving) returns the DrivingSignal which contains of the target_velocity_mps and the steering angle
+The Vehicle Controller (DrivingController) returns the DrivingSignal which contains of the target_velocity_mps and the steering angle.
 
 ## Speed Control
 For controlling the velocity, we figured out a rather simple approach. As the 
@@ -7,10 +7,8 @@ Ackermann Controller already provides some kind of PID, it seems to be sufficien
 to just forward the target velocity.
 
 ## Steering Control
-
-For steering, there had to be done some maths. It turns out that there's a rather
-simple but powerful approach to computing the steering angle. All it takes is
-capturing the vehicle's position + orientation and the next waypoint to aim at.
+### NaiveSteeringController
+It takes the vehicle's position + orientation and the next waypoint to aim at.
 
 First, we compute the direction in which the car drives by subtracting the vehicle's
 position from the aim point, providing us with a vector that points to the target direction.
@@ -21,6 +19,27 @@ Finally, we can simply subtract the directions to retrieve the steering angle.
 Of course this is really a simple approach for modeling the car, but it seems
 to work quite well. In some further tasks, we'll be figuring out if applying
 more complex vehicle models can bring additional enhancements.
+
+### StanleySteeringController
+Calculates the steering angle by the stanley-method
+
+![Stanley Controller](https://github.com/ll7/paf21-1/blob/master/imgs/stanley.png)
+
+It combines the heading and crosstrack error for calculating the steering angle.
+There is an additional PID Conroller with an I component in it to prefent the car from oszilatiating.
+
+#### References
+[https://dingyan89.medium.com/three-methods-of-vehicle-lateral-control-pure-pursuit-stanley-and-mpc-db8cc1d32081](https://dingyan89.medium.com/three-methods-of-vehicle-lateral-control-pure-pursuit-stanley-and-mpc-db8cc1d32081)
+[http://ai.stanford.edu/~gabeh/papers/hoffmann_stanley_control07.pdf](http://ai.stanford.edu/~gabeh/papers/hoffmann_stanley_control07.pdf)
+
+### predictiveStanley
+Uses Predicitions of position of the car in the futur by using the StanleySteeringController for calculating the steering angle
+
+![predictiveStanley](https://github.com/ll7/paf21-1/blob/master/imgs/predictiveStanley.PNG)
+
+#### References
+
+[https://www.researchgate.net/publication/347286170_A_path-tracking_algorithm_using_predictive_Stanley_lateral_controller/fulltext/609c290f4585158bf0a36d35/A-path-tracking-algorithm-using-predictive-Stanley-lateral-controller.pdf](https://www.researchgate.net/publication/347286170_A_path-tracking_algorithm_using_predictive_Stanley_lateral_controller/fulltext/609c290f4585158bf0a36d35/A-path-tracking-algorithm-using-predictive-Stanley-lateral-controller.pdf)
 
 ### Interfaces
 Following data interfaces are used for inter-component communication:
