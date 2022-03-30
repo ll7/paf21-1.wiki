@@ -1,6 +1,5 @@
 ## About
 The Vehicle Controller (driving) returns the DrivingSignal which contains of the target_velocity_mps and the steering angle
-## First draft
 
 ## Speed Control
 For controlling the velocity, we figured out a rather simple approach. As the 
