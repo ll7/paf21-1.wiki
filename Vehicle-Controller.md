@@ -1,22 +1,14 @@
 ## About
-The Vehicle Controller translates a given set of waypoints, the target velocity
-and some car sensor data like 
-into actionable driving signals that can be sent to the CARLA simulator.
-Its' main tasks are steering and speed control.
-
+The Vehicle Controller (driving) returns the DrivingSignal which contains of the target_velocity_mps and the steering angle
 ## First draft
 
-<details>
-<summary>Click here for details</summary>
-
-### Speed Control
+## Speed Control
 For controlling the velocity, we figured out a rather simple approach. As the 
 Ackermann Controller already provides some kind of PID, it seems to be sufficient
-to just forward the target velocity. Of course there will be further experiments
-on manipulating the acceleration property, which the Ackermann Controller exposes
-as well. But for a first prototype, this simple approach seems sufficient.
+to just forward the target velocity.
 
-### Steering Control
+## Steering Control
+
 For steering, there had to be done some maths. It turns out that there's a rather
 simple but powerful approach to computing the steering angle. All it takes is
 capturing the vehicle's position + orientation and the next waypoint to aim at.
@@ -55,12 +47,4 @@ Following data interfaces are used for inter-component communication:
 | ----- | ------------ | ----------- |
 | /carla/<vehicle_name>/ackermann_cmd | ackermann_msgs/AckermannDrive | The target speed to be achieved by continuous regulations |
 
-</details>
 
-## Speed Control
-
-TODO 
-
-## Steering Control
-
-TODO
