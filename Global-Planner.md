@@ -1,18 +1,25 @@
 # Global Planner
 
 ## Read XODR-File
-TODO
+<img src="https://github.com/ll7/paf21-1/blob/master/imgs/gp_xodr.PNG" alt="XODR XML" width="500"/>
 
-We use the XODR-files for getting all information to plan and enhance our route
+We use the XODR-files for getting all information to plan and enhance our route. A XODR-File is a XML-Like file with inforamtion of all roads, lanes, sings and other usefull things.
 
 ## Our Implementation
-TODO
 
-After reading XODR-file we calculate with help of the dijkstra-algorithem the shortest path prom start to the end position. Afterward we interpolate and enhance the points with metadata. Finally we send the data via ROS to the local planner. 
+<img src="https://github.com/ll7/paf21-1/blob/master/imgs/gp_lanes.PNG" alt="" width="150"/> 
 
+Instead of just using the middle line geometries from xodr-file, we save an geometry for each lanesection as it can be seen in the picture. Then we connect the geometry by setting weights between them and save it in a Matrix (example Road1_Lane1_Geo1 -> Road1_Lane1_Geo2).
 
+After filling the Matrix we calculate with help of the dijkstra-algorithem the shortest path from start to the end position. Beforehead we calculate in witch point the start and end point is to be located. With this path we then calcualte the resulting waypoints and metadata. Afterwards we combine this two inforamtion and send it to the local planner.
+
+<img src="https://github.com/ll7/paf21-1/blob/master/imgs/gp_overview.PNG" alt="" width="500"/>
 
 ## Problems and achievements
+
+With our implementation you have more oppertunites and slitly more information in comparison to lanelet2.
+But a lot of black magic is happening in the global planner and we recommend to use a different global planner or the one from the other group.
+
 
 <details>
   <summary>Details</summary>
@@ -103,14 +110,11 @@ _Planned for later sprints_
 In every step the weight of a lanelet will be updated. Depending on the actual traffic situation and traffic light situation. 
 
 ### Input 
-- GPS
 - Opendrive Map 
 - Landmarks 
 - Start/ Destination Position
-- Map Update 
-- Blocked Routes
 
 ### Output
-- Route Info (Waypoints, actual-lane, possible-lanes, legal-speed, dist_next_Traffic_Light, end_of_Road_section)
+- Route Info: List[Waypoint, actual-lane, possible-lanes, legal-speed, dist_next_Traffic_Light, end_of_Road_section, stop_sign_m]
 
 </details>
