@@ -14,8 +14,9 @@ Welcome to the paf21-1 wiki! Here's a quick overview over our articles.
 - [Global Planner](https://github.com/ll7/paf21-1/wiki/Global-Planner)
 
 ## Components / Sub-Components
-- [Global-Planner](https://github.com/ll7/paf21-1/wiki/Global-Planner)
-- [Local-Planner](https://github.com/ll7/paf21-1/wiki/Local-Planner)
+- Vehicle-Controller (recently reworked as one component) 
+  - [Global-Planner](https://github.com/ll7/paf21-1/wiki/Global-Planner)
+  - [Local-Planner](https://github.com/ll7/paf21-1/wiki/Local-Planner)
   - [Vehicle-Controller](https://github.com/ll7/paf21-1/wiki/Vehicle-Controller)
   - [Decision-Making-Component](https://github.com/ll7/paf21-1/wiki/Decision-Making-Component)
 - [Perception](https://github.com/ll7/paf21-1/wiki/Perception)
