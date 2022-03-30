@@ -1,5 +1,7 @@
 ## About
 The Vehicle Controller (DrivingController) returns the DrivingSignal which contains of the target_velocity_mps and the steering angle.
+It uses different Methods to Control the steering and speed of the vehicle.
+Furthermore it can detect curves on the trajectory and calculate the possible speed of the car in it.
 
 ## Speed Control
 For controlling the velocity, we figured out a rather simple approach. As the 
@@ -43,6 +45,12 @@ Uses Predicitions of position of the car in the futur by using the StanleySteeri
 
 ### CombinedSteering
 Uses StanleyController on straights and NaiveSteeringController in curves
+
+## curve detection
+The curve_detection calculate the Bounds of the next incomming curve by calculating the radii of the points in front.
+For that it uses the perimeter of Triangle and the Formula in the following Picture to get the target_velocity of the car in this curve.
+
+![Curve](https://github.com/ll7/paf21-1/blob/master/imgs/curve.PNG)
 
 ### Interfaces
 Following data interfaces are used for inter-component communication:
