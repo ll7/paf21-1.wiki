@@ -41,6 +41,9 @@ Uses Predicitions of position of the car in the futur by using the StanleySteeri
 
 [https://www.researchgate.net/publication/347286170_A_path-tracking_algorithm_using_predictive_Stanley_lateral_controller/fulltext/609c290f4585158bf0a36d35/A-path-tracking-algorithm-using-predictive-Stanley-lateral-controller.pdf](https://www.researchgate.net/publication/347286170_A_path-tracking_algorithm_using_predictive_Stanley_lateral_controller/fulltext/609c290f4585158bf0a36d35/A-path-tracking-algorithm-using-predictive-Stanley-lateral-controller.pdf)
 
+###CombinedSteering
+Uses StanleyController on straights and NaiveSteeringController in curves
+
 ### Interfaces
 Following data interfaces are used for inter-component communication:
 
