@@ -55,7 +55,7 @@ to determine the relative position of the objects. In addition to the detection 
 tracked with the help of an object tracker. The object detection sends as output to the vehicle
 control the information of the identifier, the object class and the relative position of each detected object.
 
-In dem folgenden GIF wird die Funktionsweise der Objekterkennung dargestellt.
+Following GIF outlines how the object detection works:
 
 ![](https://github.com/ll7/paf21-1/blob/master/imgs/object_detection.gif)
 
