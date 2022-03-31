@@ -75,9 +75,26 @@ In the following, different architecture models are shown. The models include th
 
 </details>
 
-## Our Architecture Model
+# Our Architecture Model
 
-[Our Architecture Model](https://github.com/ll7/paf21-1/wiki/Our-System-Architecture-Model)
+The **logical** system overview provides insight in the intercommunication between our self-driving
+components. It outlines the general dataflow from sensor information to actionable driving signals.
+
+![](https://github.com/ll7/paf21-1/blob/master/imgs/PAF_Architecture_Logical_(components).drawio.png)
+
+In contrast, the **technical** system overview focusses on the environment required to run the project's
+self-driving simulation. We're heavily relying on Docker to abstract the ROS complexity away.
+This brings several benefits such as enhanced team collaboration through simple dev machine setups,
+GitHub CI/CD pipelines and most importantly more reliable, well defined components.
+
+![](https://github.com/ll7/paf21-1/blob/master/imgs/PAF_Architecture_Technical_(adjusted).drawio.png)
+
+The original architecture used to be a pure Docker approach, theoretically capable of online reinforcement
+trainings on large GPU clusters (we didn't have the resources to test). But running the CARLA simulator
+inside a Docker container did actually cause considerable performance issues, so we decided to host the
+simulator directly on the host machine and connect all network traffic to localhost via the Docker 'host' network.
+In case a newer version fixes the performance issues, it might be beneficial to switch back to the pure
+Docker approach as it allows for more flexibility.
 
 # Technical Architecture Approach
 ## Approach Sketch
@@ -125,7 +142,7 @@ In the following, different architecture models are shown. The models include th
 - it forces developers to specify everything the system needs very explicitly, so it can run on any PC
 - the Docker images are built and evaluated server-side by GitHub, so just pull the latest version of each
 
-## Possible Implementation
+## Implementation
 
 ### Architecture Diagram
 ![](https://github.com/ll7/paf21-1/blob/master/imgs/paf_architecture.png)
@@ -181,6 +198,19 @@ In the following, different architecture models are shown. The models include th
 - package.xml
 - setup.cfg
 - setup.py
+
+## Benefits as Infrastructure as Code in PAF
+
+**Collaboration:**
+* Simple System Setup
+* access to GPU via NVIDIA Docker
+* fully-automated build / launch procedure
+* GitHub CI/CD pipelines
+
+**Portability / Scalability:**
+* Local Development
+* Remote Performance Testing
+* Live-Training on GPU Cluster (A3C RL)
 
 # List of Approaches
 
