@@ -12,7 +12,7 @@ Welcome to the paf21-1 wiki! Here's a quick overview over our articles.
 - [Global Planner](https://github.com/ll7/paf21-1/wiki/Global-Planner)
 
 ## Components / Sub-Components
-- Created [System Architecture Model](https://github.com/ll7/paf21-1/wiki/Architecture-Model)
+- Created [Architecture Model](https://github.com/ll7/paf21-1/wiki/Architecture-Model)
 - Vehicle-Controller (recently reworked as one component) 
   - [Global-Planner](https://github.com/ll7/paf21-1/wiki/Global-Planner)
   - [Local-Planner](https://github.com/ll7/paf21-1/wiki/Local-Planner)
