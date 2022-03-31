@@ -77,7 +77,7 @@ In the following, different architecture models are shown. The models include th
 
 ## Our Architecture Model
 
-TODO 
+[Our Architecture Model](https://github.com/ll7/paf21-1/wiki/Our-System-Architecture-Model)
 
 # Technical Architecture Approach
 ## Approach Sketch
@@ -192,7 +192,7 @@ TODO
 [Decision-Making-Component](https://github.com/ll7/paf21-1/wiki/Decision-Making-Component)
 
 
-## Steering
+## Steering 
 [Vehicle Controler](https://github.com/ll7/paf21-1/wiki/Vehicle-Controller)
 
 # Literature 
